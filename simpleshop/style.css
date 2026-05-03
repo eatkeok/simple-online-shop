@@ -1,0 +1,108 @@
+
+body{
+	background-color: white;
+	margin: 0px;
+	font-family: montserrat;
+}
+
+#logo{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	height: 50px;
+	width: 110px;
+}
+
+*{
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	box-sizing: border-box;
+}
+
+
+nav{
+	background: #ffffff;
+	text-align: center;
+	height: 50px;
+	width: 100%;
+	position : fixed;
+    top : 0;
+	z-index:9999;
+}
+
+nav ul{
+	display: inline-block;
+	margin-right: 20px;
+	padding: 0;
+}
+
+nav ul li{
+	display: inline-block;
+	line-height: 80px;
+	margin: 0 5px;
+}
+
+nav ul li a{
+	color: rgb(86, 86, 86);
+	font-size: 7px 13px;
+	border-radius: 3px;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+a.active{
+	background: #ababab;
+	transition: .5s;
+}
+
+a:hover{
+	background: #ababab;
+	transition: .5s;
+	color: orange;
+}
+
+div a {
+	color: rgb(86, 86, 86);
+	font-size: 7px 13px;
+	border-radius: 3px;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+#cart{
+	height: 16px;
+	width: 20px;
+}
+
+h1{
+	text-align: center;
+	color: #000;
+}
+
+.container{
+	width:auto;
+	height:auto;
+	display:block;
+	margin-left: 15%;
+	margin-right: 15%;
+	margin-top: 30px;
+	margin-bottom: auto;
+}
+
+p{
+	font-size: 25px;
+	line-height: 35px;
+	text-indent: 40px;
+	text-align: left;
+}
+
+.container-intro{
+	padding: 0px;
+}
+
+p {
+	font-size: 30px ;
+	color: rgba(60, 60, 60, 0.554);"
+}
+
